@@ -8,7 +8,7 @@ When you open an article, by double clicking it in the explorer, it will automat
 </p>
 
 ## Changing to Edit Mode
-Clicking the <img width=16 src="https://raw.githubusercontent.com/qkmaxware/RpgNotes.Desktop/root/wwwroot/static/images/folder.svg"> button will change the article mode to edit mode and allow you to see and edit the markdown contents. For information on editing articles see [here](#editing-articles).
+Clicking the <img width=16 src="https://raw.githubusercontent.com/qkmaxware/RpgNotes.Desktop/root/wwwroot/static/images/edit.svg"> button will change the article mode to edit mode and allow you to see and edit the markdown contents. For information on editing articles see [here](#editing-articles).
 
 ## Viewing Metadata
 Clicking the <img width=16 src="https://raw.githubusercontent.com/qkmaxware/RpgNotes.Desktop/root/wwwroot/static/images/info.svg"> button will bring up a side-panel that will show an article's metadata. Metadata is data about the article that has meaning, but is not necessarily a part of its content. Things like dates when events happened, or character stats could be examples of metadata. 
