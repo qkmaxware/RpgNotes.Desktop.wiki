@@ -1,7 +1,7 @@
 Articles are markdown files that are used to represent entities within your world. These files can be identified by their extension such as *.md, *.markdown, and *.mkdown. They could represent characters, locations, vehicles, world events, or even session notes. 
 
 # Viewing Articles
-When you open an article, it will automatically open to a rendered view of the article. In this screen, the article's markdown content is automatically rendered to HTML and displayed on screen in a visually appealing way (as defined by markdown [syntax](https://www.markdownguide.org/)). 
+When you open an article, by double clicking it in the explorer, it will automatically open to a rendered view of the article. In this screen, the article's markdown content is automatically rendered to HTML and displayed on screen in a visually appealing way (as defined by markdown [syntax](https://www.markdownguide.org/)). 
 
 <p align="center">
     <img src="https://github.com/qkmaxware/RpgNotes.Desktop/blob/root/docs/images/Editor.Rendered.PNG?raw=true">
