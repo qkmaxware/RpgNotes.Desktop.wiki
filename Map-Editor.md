@@ -1,0 +1,1 @@
+The map editor is used for viewing, and editing the features present on a given map file. 
