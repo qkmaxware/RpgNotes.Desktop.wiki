@@ -1,0 +1,1 @@
+The schedule viewer is designed to allow one to see all scheduled events in a given month. The events are automatically populated into the schedule by selecting them from all the articles in the world that have matching metadata to the schedule. 
