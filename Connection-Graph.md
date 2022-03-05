@@ -1,0 +1,1 @@
+The connection graph allows for visualizing how articles are related and connected.
