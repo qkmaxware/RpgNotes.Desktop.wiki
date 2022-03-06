@@ -45,6 +45,7 @@ Simple filters select a single condition to evaluate. A simple filter exists whe
 Compound filters are filters that are composed from the results of more than one filter. The individual filters are evaluated for every article and then the results combined according to the mode of the compound filter. 
 
 | Mode | Description |
+|------|-------------|
 | And | All the sub-filters must evaluate to true |
 | Or | At least one of the sub-filters must evaluate to true |
 | Xor | Only one of the sub-filters must evacuate to true |
