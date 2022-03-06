@@ -47,3 +47,16 @@ After any changes, it is wise to save the contents of the article. Pressing the 
 
 ## Changing to View Mode
 Clicking the <img width=16 src="https://raw.githubusercontent.com/qkmaxware/RpgNotes.Desktop/root/wwwroot/static/images/view.svg"> button at the far right of the toolbar will change the article mode to view mode and allow you to see the rendered contents. For information on viewing articles see [here](#viewing-articles).
+
+## Connection Syntax
+RpgNotes.Desktop uses a special syntax to create connections between articles. When using the <img width=16 src="https://raw.githubusercontent.com/qkmaxware/RpgNotes.Desktop/root/wwwroot/static/images/link.svg"> button in the toolbar, the creation of these links are automated. However, they can also be created manually using the following syntax:
+
+[ [ Path To Article From World Root&#124;Optional Alternative Text ] ] (Optional Relationship Identifier)
+
+Given the above syntax, all of the following are valid connections:
+| Example | Result |
+|---------|--------|
+| [ [ Path/To/MyArticle.md ] ] | Creates a link with the text "MyArticle" |
+| [ [ Path/To/MyArticle.md&#124;My Cool Article ] ] | Creates a link to the same article as previous, but with the text "My Cool Article" |
+| [ [ Path/To/MyArticle.md ] ] (Father Of) | Creates a link to the same article as previous, but describes the relationship as "This article is the father of MyArticle" |
+| [ [ Path/To/MyArticle.md&#124;My Cool Article ] ] (Father Of) | Creates a link to the same article as previous, but with the text "My Cool Article" and describing the relationship as "This article is the father of MyArticle" |
